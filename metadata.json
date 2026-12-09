@@ -1,0 +1,6 @@
+{
+  "name": "CampusDesk",
+  "description": "College student problem-solving portal for reporting campus issues, tracking complaints, checking assignments and practical updates, discovering hackathons and events, reading official notices, and managing admin operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
